@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitepress'
+import { matomo } from './matomo.mts'
 
 export default defineConfig({
   lang: 'pt-BR',
@@ -9,6 +10,7 @@ export default defineConfig({
   head: [
     ['link', { rel: 'icon', href: '/favicon.ico', sizes: '48x48' }],
     ['link', { rel: 'icon', href: '/logo.svg', type: 'image/svg+xml' }],
+    ['script', {}, matomo],
   ],
   sitemap: { hostname: 'https://docs.fabroku.fabricadesoftware.ifc.edu.br' },
 
