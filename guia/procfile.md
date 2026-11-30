@@ -16,7 +16,7 @@ Para parar o app, use o botão **Parar** no painel. Colocar `web=0` na tela de P
 
 ## `worker`
 
-Processo contínuo para tarefas em segundo plano, como o Celery. Se você adicionar um worker a um app que já existe, faça um novo deploy e depois ajuste a escala na tela de **Processos**.
+Processo contínuo para tarefas em segundo plano, como o Celery (veja [Redis](/servicos/redis) para o broker). Se você adicionar um worker a um app que já existe, faça um novo deploy e depois ajuste a escala na tela de **Processos**.
 
 ## `release`
 
