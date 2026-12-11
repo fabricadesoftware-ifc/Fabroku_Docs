@@ -1,0 +1,2 @@
+scripts/terminal/*.sh text eol=lf
+scripts/terminal/tapes/*.tape text eol=lf

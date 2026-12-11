@@ -17,6 +17,9 @@ fabroku run migrate
 fabroku run migrate --manage src/manage.py --noinput
 ```
 
+<video class="clipe" src="/videos/cli-migrate.mp4" autoplay loop muted playsinline controls preload="metadata" aria-label="fabroku run migrate roda as migrations no app e mostra a saída do Django"></video>
+
+
 ## `run createsuperuser`
 
 O terminal pergunta usuário, email e senha. A senha não aparece enquanto você digita.
