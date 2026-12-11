@@ -2,6 +2,12 @@
 
 Depois do primeiro deploy, quase tudo se faz na tela do app: **Projetos → seu projeto → seu app**.
 
+## Criar um projeto e chamar a equipe
+
+Em **Projetos → Novo projeto**, dê um nome e busque os colegas pelo usuário do GitHub. Todos os membros podem criar e mexer nos apps do projeto.
+
+<video class="clipe" src="/videos/criar-projeto.mp4" autoplay loop muted playsinline controls preload="metadata" aria-label="Criando o projeto Sistema da Biblioteca e adicionando a colega maria pelo GitHub"></video>
+
 ## Variáveis de ambiente
 
 No card **Variáveis de Ambiente** você adiciona, edita e remove variáveis. Nada é salvo na hora: cada mudança fica marcada como **nova**, **alterada** ou **removida**, e só vai para o app quando você clica em **Aplicar e reiniciar**. Várias mudanças viram um reinício só.
@@ -12,6 +18,12 @@ No card **Variáveis de Ambiente** você adiciona, edita e remove variáveis. Na
 - Uma variável removida pode voltar com **Restaurar**, enquanto não for aplicada.
 - **Importar .env** aceita o conteúdo de um arquivo `.env` colado (`CHAVE=valor`, uma por linha).
 - Enquanto o app reinicia, o card fica travado. Ele libera sozinho quando o app volta.
+
+### Importar um .env
+
+Cole o conteúdo do seu `.env` em **Importar .env**. As variáveis entram como novas e vão para o app no **Aplicar e reiniciar**.
+
+<video class="clipe" src="/videos/importar-env.mp4" autoplay loop muted playsinline controls preload="metadata" aria-label="Colando três variáveis no Importar .env e aplicando"></video>
 
 ## Processos
 

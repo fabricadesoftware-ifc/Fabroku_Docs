@@ -143,6 +143,56 @@ const CLIPES = {
       await espera(page, 3500)
     },
   },
+  // guia/painel.md
+  'criar-projeto': {
+    recorte: 'conteudo',
+    async roteiro (page, marca) {
+      await page.goto(`${BASE}/projects/new`)
+      await page.getByPlaceholder('Meu projeto incrível').waitFor()
+      await espera(page, 800)
+      marca()
+      await digita(page, page.getByPlaceholder('Meu projeto incrível'), 'Sistema da Biblioteca')
+      await digita(page, page.locator('.v-autocomplete input').first(), 'maria')
+      await espera(page, 1200)
+      await clica(page, page.getByRole('option').first(), 1000)
+      await page.keyboard.press('Escape')
+      await espera(page, 500)
+      await clica(page, page.getByRole('button', { name: /Criar Projeto/ }), 3000)
+    },
+  },
+  // servicos/s3.md
+  'criar-s3': {
+    recorte: 'conteudo',
+    async roteiro (page, marca) {
+      await page.goto(`${BASE}/projects/p1/2`)
+      const card = page.locator('.v-card', { hasText: 'Serviços Vinculados' }).first()
+      await centraliza(page, card)
+      marca()
+      await espera(page, 600)
+      await clica(page, card.getByRole('button', { name: /Criar serviço/ }), 700)
+      await clica(page, page.getByText('Armazenamento S3', { exact: true }).last(), 4500)
+    },
+  },
+  // guia/painel.md
+  'importar-env': {
+    recorte: 'conteudo',
+    async roteiro (page, marca) {
+      await page.goto(`${BASE}/projects/p1/1`)
+      const card = page.locator('.v-card', { hasText: 'Variáveis de Ambiente' }).first()
+      await centraliza(page, card)
+      marca()
+      await espera(page, 600)
+      await clica(page, card.getByRole('button', { name: /Importar \.env/ }), 600)
+      const dlg = page.locator('.v-dialog').last()
+      const texto = dlg.getByLabel('Conteúdo do .env')
+      await clica(page, texto, 150)
+      await texto.pressSequentially('EMAIL_HOST=smtp.exemplo.com\nEMAIL_PORT=587\nSITE_NAME=Biblioteca', { delay: 35 })
+      await espera(page, 600)
+      await clica(page, dlg.getByRole('button', { name: /^Importar$/ }), 1500)
+      await centraliza(page, card.getByRole('button', { name: /Aplicar e reiniciar/ }))
+      await clica(page, card.getByRole('button', { name: /Aplicar e reiniciar/ }), 5000)
+    },
+  },
 }
 
 const navegador = await chromium.launch({ channel: CANAL, headless: true })
