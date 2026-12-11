@@ -18,6 +18,15 @@
   scrollbar-color: var(--vp-c-divider) transparent;
 }
 
+/* Clipes dos tutoriais (public/videos, gravados por scripts/clipes) */
+.vp-doc video.clipe {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
+  display: block;
+  margin: 16px 0 8px;
+  max-width: 100%;
+}
+
 .dark {
   --vp-c-brand-1: #8b9bff;
   --vp-c-brand-2: #6f80f5;

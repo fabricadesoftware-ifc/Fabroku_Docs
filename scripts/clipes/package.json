@@ -1,0 +1,12 @@
+{
+  "name": "fabroku-docs-clipes",
+  "private": true,
+  "type": "module",
+  "description": "Grava os clipes dos tutoriais a partir do painel em modo mock",
+  "scripts": {
+    "gravar": "node gravar.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.66.0"
+  }
+}
