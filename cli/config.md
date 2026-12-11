@@ -20,6 +20,9 @@ fabroku config list      # mostra as opções atuais
 fabroku config reset     # volta ao padrão
 ```
 
+<video class="clipe" src="/videos/cli-config.mp4" autoplay loop muted playsinline controls preload="metadata" aria-label="fabroku config lista os temas e troca para tokyo-night; o fabroku apps já sai nas cores novas"></video>
+
+
 | Opção | Valores | Padrão |
 |---|---|---|
 | `tema` | um dos nomes de `fabroku config temas` | `fabroku` |

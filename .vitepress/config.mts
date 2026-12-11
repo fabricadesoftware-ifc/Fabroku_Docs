@@ -23,7 +23,7 @@ export default defineConfig({
     nav: [
       { text: 'Guia', link: '/guia/introducao', activeMatch: '/guia/' },
       { text: 'Serviços', link: '/servicos/postgres', activeMatch: '/servicos/' },
-      { text: 'CLI', link: '/cli/instalacao', activeMatch: '/cli/' },
+      { text: 'CLI', link: '/cli/', activeMatch: '/cli/' },
       { text: 'IA (MCP)', link: '/ia/mcp', activeMatch: '/ia/' },
       { text: 'Abrir o painel', link: 'https://fabroku.fabricadesoftware.ifc.edu.br' },
     ],
@@ -58,6 +58,7 @@ export default defineConfig({
         text: 'CLI',
         collapsed: true,
         items: [
+          { text: 'CLI em 1 minuto', link: '/cli/' },
           { text: 'Instalação e login', link: '/cli/instalacao' },
           { text: 'verify', link: '/cli/verify' },
           { text: 'deploy e apps', link: '/cli/deploy' },

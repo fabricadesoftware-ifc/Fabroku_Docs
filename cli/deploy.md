@@ -4,6 +4,8 @@
 
 Faz um novo deploy do app com o último commit da branch no GitHub.
 
+<video class="clipe" src="/videos/cli-deploy.mp4" autoplay loop muted playsinline controls preload="metadata" aria-label="fabroku deploy localiza o app pelo git remote, verifica os arquivos, dispara o deploy e mostra o progresso até concluir"></video>
+
 ```bash
 # Na pasta do repositório (descobre o app pelo git remote)
 fabroku deploy
@@ -32,6 +34,9 @@ Lista os seus apps.
 fabroku apps
 fabroku apps --project <id-do-projeto>
 ```
+
+<video class="clipe" src="/videos/cli-apps.mp4" autoplay loop muted playsinline controls preload="metadata" aria-label="fabroku apps lista os apps em tabela, com status e domínio"></video>
+
 
 | Status | Significado |
 |---|---|

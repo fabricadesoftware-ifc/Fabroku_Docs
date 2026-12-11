@@ -8,6 +8,8 @@ fabroku verify --fix
 fabroku verify --type backend --fix
 ```
 
+<video class="clipe" src="/videos/cli-verify.mp4" autoplay loop muted playsinline controls preload="metadata" aria-label="fabroku verify acusa o .python-version no formato python-3.13.2 e o --fix corrige para 3.13"></video>
+
 ## Opções
 
 | Opção | O que faz | Padrão |
