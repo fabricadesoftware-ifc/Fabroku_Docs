@@ -40,6 +40,7 @@ export default defineConfig({
       {
         text: 'Guias por tipo de projeto',
         items: [
+          { text: 'Projetos de exemplo', link: '/guia/exemplos' },
           { text: 'Backend Django', link: '/guia/django' },
           { text: 'Frontend Vue / Vite', link: '/guia/frontend' },
           { text: 'Procfile e processos', link: '/guia/procfile' },
