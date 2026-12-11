@@ -51,6 +51,7 @@ export default defineConfig({
         items: [
           { text: 'PostgreSQL e PostGIS', link: '/servicos/postgres' },
           { text: 'Armazenamento S3', link: '/servicos/s3' },
+          { text: 'Redis', link: '/servicos/redis' },
         ],
       },
       {
