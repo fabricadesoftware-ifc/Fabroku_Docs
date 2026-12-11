@@ -6,6 +6,8 @@ export default defineConfig({
   title: 'Fabroku',
   description: 'Documentação do Fabroku, a plataforma de deploy da Fábrica de Software do IFC Araquari',
   cleanUrls: true,
+  // scripts/clipes grava os vídeos; não é página do site.
+  srcExclude: ['scripts/**'],
   lastUpdated: false,
   head: [
     ['link', { rel: 'icon', href: '/favicon.ico', sizes: '48x48' }],
@@ -32,6 +34,7 @@ export default defineConfig({
         items: [
           { text: 'O que é o Fabroku', link: '/guia/introducao' },
           { text: 'Primeiro deploy', link: '/guia/primeiro-deploy' },
+          { text: 'Usar o painel', link: '/guia/painel' },
         ],
       },
       {

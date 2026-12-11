@@ -36,6 +36,10 @@ git push origin main
 4. Configure as variáveis de ambiente (`SECRET_KEY`, `DEBUG`...).
 5. Clique em **Deploy** e acompanhe o log.
 
+<video class="clipe" src="/videos/criar-app.mp4" autoplay loop muted playsinline controls preload="metadata" aria-label="Criando o app meu-tcc no painel e acompanhando o deploy até o app ficar no ar"></video>
+
+O botão do deploy mostra o andamento (Publicando… N%) e vira **No ar** quando termina. Para mudar variáveis, processos e ver os logs depois, veja [Usar o painel](./painel).
+
 ## 4. Próximos deploys
 
 Depois de cada `git push`:
