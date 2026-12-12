@@ -33,6 +33,10 @@ O erro de verdade quase sempre está nas primeiras linhas vermelhas, não na úl
 2. Corrija o arquivo citado no seu repositório.
 3. Faça `git push`. O app tenta de novo sozinho.
 
+Pela CLI, o `fabroku deploy` mostra a mesma causa no fim:
+
+<video class="clipe" src="/videos/cli-deploy-falha.mp4" autoplay loop muted playsinline controls preload="metadata" aria-label="fabroku deploy falha com No matching distribution found for Djngo e o cat requirements.txt mostra o erro de digitação"></video>
+
 ## Dados
 
 | Problema | Solução |

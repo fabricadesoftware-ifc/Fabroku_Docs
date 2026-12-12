@@ -47,6 +47,14 @@ export default defineConfig({
         ],
       },
       {
+        text: 'Casos de uso',
+        items: [
+          { text: 'Do zero ao ar pelo terminal', link: '/casos/terminal' },
+          { text: 'Front em Vue e API em Django', link: '/casos/front-e-api' },
+          { text: 'Levar os dados para o Fabroku', link: '/casos/dados' },
+        ],
+      },
+      {
         text: 'Serviços',
         items: [
           { text: 'PostgreSQL e PostGIS', link: '/servicos/postgres' },

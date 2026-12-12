@@ -26,6 +26,10 @@ fabroku deploy --skip-verify --no-wait
 
 Sem `--app`, a CLI procura o app cuja URL de repositório bate com o `git remote origin`. Antes do deploy ela roda o `fabroku verify`; depois mostra o progresso e, no fim, o endereço do app ou o erro.
 
+Quando o deploy falha, a CLI mostra a causa. Aqui o `requirements.txt` tem `Djngo` no lugar de `Django`:
+
+<video class="clipe" src="/videos/cli-deploy-falha.mp4" autoplay loop muted playsinline controls preload="metadata" aria-label="fabroku deploy falha com No matching distribution found for Djngo e o cat requirements.txt mostra o erro de digitação"></video>
+
 ## `fabroku apps`
 
 Lista os seus apps.
