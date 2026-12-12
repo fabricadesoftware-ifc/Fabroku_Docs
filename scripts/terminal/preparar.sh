@@ -17,6 +17,12 @@ touch manage.py && printf 'django==5.2.9\ngunicorn\n' > requirements.txt
 printf 'web: gunicorn config.wsgi --log-file -\n' > Procfile && printf '3.13\n' > .python-version
 git init -q -b main && git remote add origin https://github.com/fabroku-exemplos/django-minimo.git
 
+# tcc-loja: requirements.txt com erro de digitação (o deploy falha)
+mkdir -p /demo/tcc-loja && cd /demo/tcc-loja
+touch manage.py && printf 'Djngo==5.2.9\ngunicorn\n' > requirements.txt
+printf 'web: gunicorn config.wsgi --log-file -\n' > Procfile && printf '3.13\n' > .python-version
+git init -q -b main && git remote add origin https://github.com/fabroku-exemplos/flask-minimo.git
+
 sleep 1
 cd /demo
 for tape in /tapes/*.tape; do

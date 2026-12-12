@@ -9,6 +9,8 @@ fabroku webhook 15 --setup # cria ou recria o webhook
 fabroku webhook 15 --test  # testa o status no commit
 ```
 
+<video class="clipe" src="/videos/cli-webhook.mp4" autoplay loop muted playsinline controls preload="metadata" aria-label="fabroku webhook diagnostica o app, acusa que falta o webhook, e o --setup cria o webhook"></video>
+
 ## O que o diagnóstico confere
 
 | Verificação | O que significa |
