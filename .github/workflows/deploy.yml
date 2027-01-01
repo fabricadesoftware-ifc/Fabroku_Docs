@@ -6,6 +6,9 @@ on:
       - main
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   deploy:
     runs-on: ubuntu-24.04
@@ -16,7 +19,7 @@ jobs:
           fetch-depth: 0
 
       - name: Push to dokku
-        uses: dokku/github-action@master
+        uses: dokku/github-action@a38b28b1f65617ee2b12e0ca96315fd5f889292f # master em 2026-08-01
         with:
           git_remote_url: 'ssh://dokku@class.fabricadesoftware.ifc.edu.br:1022/fabroku-docs'
           ssh_private_key: ${{ secrets.SSH_PRIVATE_KEY }}
